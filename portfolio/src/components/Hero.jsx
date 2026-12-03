@@ -10,8 +10,8 @@ export default function Hero() {
       <motion.div className="hero-copy" initial={{ opacity: 0, y: 22 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7 }}>
         <div className="availability"><span className="pulse-dot" /> {site.availability}</div>
         <p className="hero-kicker"><Sparkles size={15} /> {site.role} · {site.location}</p>
-        <h1>I turn complex<br /><span className="gradient-text">problems into</span><br />useful products.</h1>
-        <p className="hero-intro">I am Lawrence — a developer interested in building thoughtful digital experiences, practical backend systems, and intelligent tools that solve real problems.</p>
+        <h1>I build<br /><span className="gradient-text">practical software</span><br />that solves real-world problems.</h1>
+        <p className="hero-intro">I'm Lawrence, a junior softaware developer working with Python, React, and backend technologies to build useful digital products. I'm also developing my expertise in data science and AI, with an interest in applying intelligent systems to meaningful use cases.</p>
         <div className="hero-buttons">
           <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
           <a className="button button-quiet" href="#contact">Get in touch <ArrowDown size={16} /></a>

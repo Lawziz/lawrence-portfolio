@@ -105,7 +105,7 @@ export const education = [
   {
     qualification: 'AI in Medicine and Health',
     institution: 'University of Bristol',
-    detail: 'Unconditional admission. Add programme dates and any confirmed scholarship or enrolment details when ready.',
+    detail: 'Received an offer of unconditional admission to pursue postgraduate study focused on artificial intelligence applications in medicine and healthcare.',
   },
 ]
 
@@ -113,14 +113,14 @@ export const certifications = [
    {
     qualification: 'Cyber Threat Management',
     institution: 'Cisco',
-    detail: 'comprehensive intro to cyber security, data privacy and data protection',
+    detail: 'Completed Cisco\'s Cyber Threat management course, covering compliance frameworks, network vulnerability assessments, risk management plannning, incident response, and internal and external security incident forensic investigations.',
     certificateUrl: '/cyber-threat.pdf',
   },
 
   {
     qualification: 'Introduction to Cyber Security',
     institution: 'Cisco',
-    detail: 'Comprehensive intro to cyber security, data privacy and data protection',
+    detail: 'Completed Cisco Network Academy\'s Intro to cybersecurity course, gaining foundational knowledge of online safety, common cyber threats, vulnerabilities, and practical methods for protecting personal and organizational data and digital operations.',
     certificateUrl: '/intro-cyber-security.pdf',
   },
 

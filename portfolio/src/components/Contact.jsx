@@ -7,18 +7,46 @@ export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' })
   const [copied, setCopied] = useState(false)
   const [error, setError] = useState('')
+  const [status, setStatus] = useState('idle')
   const update = e => setForm({ ...form, [e.target.name]: e.target.value })
 
-  function submit(e) {
+  async function submit(e) {
     e.preventDefault()
     setError('')
-    if (!site.email) {
-      setError('Add your email address in src/data/site.js before enabling the contact form.')
+    setStatus('idle')
+    const accessKey = import.meta.env.VITE_WEB3FORMS_KEY
+    if (!accessKey) {
+      setError('The contact form is not configured. Add VITE_WEB3FORMS_KEY to your .env file and restart the app.')
       return
     }
-    const body = `From: ${form.name} (${form.email})\n\n${form.message}`
-    const url = `mailto:${site.email}?subject=${encodeURIComponent(form.subject)}&body=${encodeURIComponent(body)}`
-    window.location.href = url
+
+    setStatus('sending')
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          access_key: accessKey,
+          name: form.name,
+          email: form.email,
+          subject: form.subject.trim() || `Portfolio message from ${form.name}`,
+          message: form.message,
+          from_name: 'Lawrence Portfolio',
+        }),
+      })
+      const data = await response.json()
+      if (!response.ok || !data.success) {
+        setError(data.message || 'Your message could not be sent. Please try again or email me directly.')
+        setStatus('idle')
+        return
+      }
+
+      setStatus('sent')
+      setForm({ name: '', email: '', subject: '', message: '' })
+    } catch {
+      setStatus('idle')
+      setError('Could not connect to the message service. Please try again or email me directly.')
+    }
   }
 
   async function copyEmail() {
@@ -46,13 +74,13 @@ export default function Contact() {
         </div>
         <form className="contact-form" onSubmit={submit}>
           <div className="form-heading"><span>01 / SEND A MESSAGE</span><p>Tell me a little about what you have in mind.</p></div>
-          <label>Your name<input name="name" value={form.name} onChange={update} placeholder="Jane Smith" required /></label>
-          <label>Email address<input name="email" type="email" value={form.email} onChange={update} placeholder="jane@company.com" required /></label>
+          <label>Your name<input name="name" value={form.name} onChange={update} placeholder="Adewale Musa" required /></label>
+          <label>Email address<input name="email" type="email" value={form.email} onChange={update} placeholder="adewale@company.com" required /></label>
           <label>Subject<input name="subject" value={form.subject} onChange={update} placeholder="Let's build something" required /></label>
           <label>Message<textarea name="message" value={form.message} onChange={update} placeholder="A few details about your idea..." rows="4" required /></label>
           {error && <p className="form-error" role="alert">{error}</p>}
-          <button className="button button-primary form-submit" type="submit">Prepare message <Send size={15} /></button>
-          <p className="form-note">Your email app will open with the message ready to send.</p>
+          <button className="button button-primary form-submit" type="submit" disabled={status === 'sending'}>{status === 'sending' ? 'Sending...' : status === 'sent' ? 'Message sent' : 'Send message'} <Send size={15} /></button>
+          <p className="form-note" aria-live="polite">{status === 'sent' ? 'Thanks for your message. I’ll be in touch soon.' : 'Your message will be sent securely.'}</p>
         </form>
       </div>
     </section>

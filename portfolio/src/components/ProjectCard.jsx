@@ -6,7 +6,7 @@ const visualClass = { jobs: 'visual-jobs', library: 'visual-library', hospitalit
 export default function ProjectCard({ project }) {
   return (
     <motion.article className="project-card" layout whileHover={{ y: -5 }} transition={{ duration: .22 }}>
-      <div className={`project-visual ${visualClass[project.visual] || ''}`}>
+      <div className={`project-visual ${visualClass[project.visual] || ''}`} role="img" aria-label={`Illustrative interface preview for ${project.title}`}>
         <div className="visual-window">
           <div className="window-top"><i /><i /><i /><span>{project.title}</span></div>
           {project.visual === 'jobs' && <div className="mock-dashboard"><div className="mock-side" /><div className="mock-content"><b>Application overview</b><div className="mock-stats"><i /><i /><i /></div><div className="mock-lines"><i /><i /><i /><i /></div></div></div>}
