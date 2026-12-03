@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowUpRight, Mail, Github, Linkedin, Send, Copy, Check } from 'lucide-react'
+import { ArrowUpRight, Mail, Github, Linkedin, MessageCircle, Send, Copy, Check } from 'lucide-react'
 import { site } from '../data/site'
 import SectionHeading from './SectionHeading'
 
@@ -41,6 +41,7 @@ export default function Contact() {
           <div className="contact-socials">
             <a href={site.github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub <ArrowUpRight size={13} /></a>
             {site.linkedin && <a href={site.linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn <ArrowUpRight size={13} /></a>}
+            {site.whatsapp && <a href={site.whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={17} /> WhatsApp <ArrowUpRight size={13} /></a>}
           </div>
         </div>
         <form className="contact-form" onSubmit={submit}>

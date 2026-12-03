@@ -16,6 +16,7 @@ export default function ProjectCard({ project }) {
           {project.visual === 'audio' && <div className="mock-audio"><div className="audio-wave">{Array.from({ length: 22 }, (_, i) => <i key={i} style={{ height: `${18 + ((i * 17) % 55)}px` }} />)}</div><b>Words into sound.</b></div>}
         </div>
         <span className="project-number">{project.number}</span>
+        <span className="project-preview-label">Illustrative preview</span>
       </div>
       <div className="project-info">
         <div className="project-meta"><span>{project.category}</span>{project.featured && <span className="featured-label">FEATURED</span>}</div>

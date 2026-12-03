@@ -560,6 +560,7 @@ button{color:inherit}
 .audio-wave{display:flex;align-items:center;gap:3px;height:75px}
 .audio-wave i{width:3px;border-radius:4px;background:linear-gradient(#bd8ce9,#63d7c8);opacity:.8}
 .mock-audio b{font-size:11px}.project-number{position:absolute;top:14px;right:15px;font-family:'DM Mono',monospace;font-size:9px;color:#aaa2bf;z-index:1}
+.project-preview-label{position:absolute;bottom:14px;left:15px;z-index:1;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.04em;color:#aaa2bf}
 
 .project-info{padding:23px 24px 25px}.project-meta{display:flex;justify-content:space-between;align-items:center;font-family:'DM Mono',monospace;font-size:8px;color:#9b97aa;text-transform:uppercase;letter-spacing:.08em}
 .featured-label{color:#b9a4ff}

@@ -5,7 +5,7 @@ export const site = {
   email: 'lawrenceogbaji01@gmail.com', // Add a public contact email before launch.
   github: 'https://github.com/Lawziz',
   linkedin: 'https://www.linkedin.com/in/ogbaji-lawrence', // Add your real LinkedIn profile URL.
-  whatsapp: '', //not yet activated
+  whatsapp: 'https://wa.me/2347068924815',
   resumeUrl: '/resume.pdf', // Add /resume.pdf after placing your PDF in public/.
   location: 'Nigeria',
   availability: 'Open to meaningful opportunities',
