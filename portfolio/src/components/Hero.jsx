@@ -11,7 +11,7 @@ export default function Hero() {
         <div className="availability"><span className="pulse-dot" /> {site.availability}</div>
         <p className="hero-kicker"><Sparkles size={15} /> {site.role} · {site.location}</p>
         <h1>I build<br /><span className="gradient-text">practical software</span><br />that solves real-world problems.</h1>
-        <p className="hero-intro">I'm Lawrence, a junior softaware developer working with Python, React, and backend technologies to build useful digital products. I'm also developing my expertise in data science and AI, with an interest in applying intelligent systems to meaningful use cases.</p>
+        <p className="hero-intro">I'm Lawrence, a junior software developer working with Python, React, and backend technologies to build useful digital products. I'm also developing my expertise in data science and AI, with an interest in applying intelligent systems to meaningful use cases.</p>
         <div className="hero-buttons">
           <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17} /></a>
           <a className="button button-quiet" href="#contact">Get in touch <ArrowDown size={16} /></a>

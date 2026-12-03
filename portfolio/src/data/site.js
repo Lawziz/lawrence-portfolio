@@ -113,21 +113,21 @@ export const certifications = [
    {
     qualification: 'Cyber Threat Management',
     institution: 'Cisco',
-    detail: 'Completed Cisco\'s Cyber Threat management course, covering compliance frameworks, network vulnerability assessments, risk management plannning, incident response, and internal and external security incident forensic investigations.',
+    detail: 'Completed Cisco\'s student level Cyber Threat Management course, covering compliance frameworks, network vulnerability assessments, risk management plannning, incident response, and internal and external security incident forensic investigations.',
     certificateUrl: '/cyber-threat.pdf',
   },
 
   {
     qualification: 'Introduction to Cyber Security',
     institution: 'Cisco',
-    detail: 'Completed Cisco Network Academy\'s Intro to cybersecurity course, gaining foundational knowledge of online safety, common cyber threats, vulnerabilities, and practical methods for protecting personal and organizational data and digital operations.',
+    detail: 'Completed Cisco Network Academy\'s student level Introduction to CyberSecurity course, gaining foundational knowledge of online safety, common cyber threats, vulnerabilities, and practical methods for protecting personal and organizational data and digital operations.',
     certificateUrl: '/intro-cyber-security.pdf',
   },
 
   {
     qualification: 'Data Analytics',
     institution: 'SKill2Scale',
-    detail: 'An Intensive hand-on training in ene-to-end data analysis, with applied technical skills in Excel, SQL, Pyhton, and Power BI/Tableau accross real-world datasets and capstone projects to deliver actionable business recommendations.',
+    detail: 'An Intensive hand-on training in end-to-end data analysis, with applied technical skills in Excel, SQL, Python, and Power BI/Tableau across real-world datasets and capstone projects to deliver actionable business recommendations.',
     certificateUrl: '/intro-data-analytics.pdf',
   },
 ]
